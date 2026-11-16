@@ -407,16 +407,21 @@
             <div class="proj-sub">原生桌面 GUI · SDL2 + Dear ImGui</div>
           </div>
         </div>
+        <a class="proj-site" href="https://cjp.dxxj.de5.net" target="_blank" rel="noopener">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          cjp.dxxj.de5.net
+        </a>
         <p class="proj-desc">CliJudge 的原生图形界面版本：基于 SDL2 + Dear ImGui 的桌面应用，与命令行版共用同一个 <code>data/</code> 目录与数据格式，评测在后台异步执行，界面不阻塞。</p>
         <ul class="proj-list">
-          <li>桌面端 Windows / Linux（x64 与 ARM64），另提供 Android APK（移动端仅管理与浏览，不在设备上编译评测）</li>
+          <li>桌面端 Windows x64 / Linux x64 · ARM64，另提供 Android APK（移动端仅管理与浏览，不在设备上编译评测）</li>
           <li>不复制数据层：直接复用 clijudge 的 <code>ProblemStore</code> / <code>ContestStore</code> / <code>SubmitStore</code> / <code>judge</code>，修改类操作共用同一把跨进程数据锁</li>
           <li>自绘 Markdown 渲染（标题 / 列表 / 代码块 / 表格 / 引用 / 链接），不依赖浏览器或第三方渲染库</li>
-          <li>CI 构建 Windows、Linux x64 / ARM64 与 Android APK 四个产物；推 <code>v*</code> 标签时创建 Release</li>
+          <li>v1.0.0 已发布：Windows 单文件静态链接、Linux 压缩包、Android APK</li>
         </ul>
         <div class="proj-actions">
-          <a class="chip cta" href="https://github.com/dxxjudges/clijudgepp" target="_blank" rel="noopener">GitHub 仓库</a>
-          <a class="chip" href="https://github.com/dxxjudges/clijudgepp/actions" target="_blank" rel="noopener">CI 构建产物</a>
+          <a class="chip cta" href="https://cjp.dxxj.de5.net" target="_blank" rel="noopener">在线站点</a>
+          <a class="chip" href="https://github.com/dxxjudges/clijudgepp" target="_blank" rel="noopener">GitHub 仓库</a>
+          <a class="chip" href="https://github.com/dxxjudges/clijudgepp/releases/latest" target="_blank" rel="noopener">Releases 下载</a>
           <a class="chip" href="https://github.com/dxxjudges/clijudgepp#readme" target="_blank" rel="noopener">构建说明</a>
         </div>
       </div>
@@ -592,7 +597,7 @@
           <tr>
             <td class="row-name">站点</td>
             <td><a class="lnk" href="https://nold.dxxj.de5.net" target="_blank" rel="noopener">nold.dxxj.de5.net</a></td>
-            <td><a class="lnk" href="https://jl.dxxj.de5.net" target="_blank" rel="noopener">jl.dxxj.de5.net</a></td>
+            <td><a class="lnk" href="https://jl.dxxj.de5.net" target="_blank" rel="noopener">jl.dxxj.de5.net</a><br><a class="lnk" href="https://cjp.dxxj.de5.net" target="_blank" rel="noopener">cjp.dxxj.de5.net</a>（CliJudge++）</td>
           </tr>
           <tr>
             <td class="row-name">定位</td>
@@ -707,7 +712,7 @@ clijudge problem create "A + B Problem"</code></pre>
           <li><b style="color:var(--text);">CliJudge</b>：npm 会自动按平台与架构挑选预编译二进制</li>
           <li>也可从 <a class="lnk" href="https://github.com/dxxjudges/clijudge/releases" target="_blank" rel="noopener">Releases</a> 直接下载 <code>clijudge.exe</code> / <code>clijudge-linux.bin</code></li>
           <li>数据默认存放在可执行文件同级的 <code>data/</code>，可用 <code>CLIJUDGE_DATA_DIR</code> 覆盖</li>
-          <li>想要图形界面：克隆 <code>clijudgepp</code> 后 <code>cmake --build</code>，或从它的 CI 产物下载桌面版 / Android APK</li>
+          <li>想要图形界面：用 <a class="lnk" href="https://cjp.dxxj.de5.net" target="_blank" rel="noopener">CliJudge++</a>，可从 <a class="lnk" href="https://github.com/dxxjudges/clijudgepp/releases/latest" target="_blank" rel="noopener">Releases</a> 下载桌面版 / Android APK，或克隆后 <code>cmake --build</code></li>
         </ol>
       </div>
     </div>
@@ -815,6 +820,7 @@ clijudge problem create "A + B Problem"</code></pre>
     <p style="margin-top: 8px; display: flex; gap: 24px; justify-content: center; flex-wrap: wrap;">
       <a href="https://nold.dxxj.de5.net" target="_blank" rel="noopener" style="color: var(--accent-2);">NoldOJ 站点</a>
       <a href="https://jl.dxxj.de5.net" target="_blank" rel="noopener" style="color: var(--accent-2);">CliJudge 站点</a>
+      <a href="https://cjp.dxxj.de5.net" target="_blank" rel="noopener" style="color: var(--accent-2);">CliJudge++ 站点</a>
       <a href="https://nojc.dxxj.de5.net" target="_blank" rel="noopener" style="color: var(--accent-2);">NoldOJ CLI 文档</a>
       <a href="https://github.com/dxxjudges" target="_blank" rel="noopener" style="color: var(--accent-2);">GitHub 组织</a>
       <a href="mailto:dxx114514@hotmail.com" style="color: var(--accent-2);">联系: dxx114514@hotmail.com</a>
