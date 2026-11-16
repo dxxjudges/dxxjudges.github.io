@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>dxxjudges - 开源在线评测系统（OJ）组织</title>
-<meta name="description" content="dxxjudges 是一个专注于在线评测系统（OJ）的开源组织，代表作：NoldOJ（Windows Web 在线评测系统）与 CliJudge（Windows / Linux 命令行评测系统）。">
+<meta name="description" content="dxxjudges 是一个专注于在线评测系统（OJ）的开源组织，代表作：NoldOJ（Windows Web 在线评测系统）、CliJudge（跨平台命令行评测系统），以及配套的 CliJudge++ 桌面 GUI / Android APK 与 NoldOJ CLI 命令行客户端。">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="assets/logo/png/logo-256.png">
 <meta property="og:title" content="dxxjudges - 开源在线评测系统（OJ）组织">
-<meta property="og:description" content="NoldOJ 与 CliJudge 两套开源在线评测系统：Web 全栈与命令行双形态，共享同一套沙箱安全内核。">
+<meta property="og:description" content="NoldOJ 与 CliJudge 两套开源评测内核，外加 CliJudge++ 桌面 GUI / Android APK 与 NoldOJ CLI 客户端：Web 全栈、命令行、原生图形界面多种形态，共享同一套沙箱安全内核。">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://github.com/dxxjudges">
+<meta property="og:url" content="https://dxxj.de5.net/">
 <meta property="og:image" content="https://dxxj.de5.net/assets/logo/png/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="dxxjudges - 开源在线评测系统（OJ）组织">
-<meta name="twitter:description" content="NoldOJ 与 CliJudge 两套开源在线评测系统：Web 全栈与命令行双形态，共享同一套沙箱安全内核。">
+<meta name="twitter:description" content="NoldOJ 与 CliJudge 两套开源评测内核，外加 CliJudge++ 桌面 GUI / Android APK 与 NoldOJ CLI 客户端：Web 全栈、命令行、原生图形界面多种形态，共享同一套沙箱安全内核。">
 <meta name="twitter:image" content="https://dxxj.de5.net/assets/logo/png/og-image.png">
 <style>
   :root {
@@ -226,6 +226,16 @@
   .chip.cta:hover { filter: brightness(1.1); }
   .proj.cj .chip.cta { background: linear-gradient(135deg, var(--accent-2), #0ea5b7); }
 
+  /* CliJudge++ (native GUI) and NoldOJ CLI accents */
+  .proj.cpp::after { background: linear-gradient(90deg, var(--accent-3), var(--accent)); }
+  .proj.cpp .proj-logo { background: linear-gradient(135deg, var(--accent-3), #7c3aed); box-shadow: 0 10px 24px -10px rgba(167,139,250,.6); }
+  .proj.cpp .proj-list li::before { background: var(--accent-3); }
+  .proj.cpp .chip.cta { background: linear-gradient(135deg, var(--accent-3), #7c3aed); }
+  .proj.ncli::after { background: linear-gradient(90deg, var(--green), var(--accent-2)); }
+  .proj.ncli .proj-logo { background: linear-gradient(135deg, var(--green), #0d9488); box-shadow: 0 10px 24px -10px rgba(52,211,153,.5); }
+  .proj.ncli .proj-list li::before { background: var(--green); }
+  .proj.ncli .chip.cta { background: linear-gradient(135deg, var(--green), #0d9488); }
+
   /* Security spotlight */
   .spotlight { background: linear-gradient(135deg, rgba(99,102,241,.12), rgba(34,211,238,.06)); border: 1px solid var(--card-border); border-radius: 20px; padding: 44px; }
   .spotlight .grid { margin-top: 26px; }
@@ -301,7 +311,7 @@
   <div class="wrap">
     <div class="hero-badge"><span class="dot"></span>专注在线评测系统（OJ）的开源组织</div>
     <h1>让每一份提交<span class="grad">都跑在沙箱里</span></h1>
-    <p class="hero-sub">dxxjudges 维护两套开源在线评测系统：<b>NoldOJ</b> —— 完整的 Windows Web OJ；<b>CliJudge</b> —— 轻量级跨平台命令行 OJ。同一套沙箱安全内核，两种使用形态。</p>
+    <p class="hero-sub">dxxjudges 维护两套开源评测内核：<b>NoldOJ</b> —— 完整的 Windows Web OJ；<b>CliJudge</b> —— 轻量级跨平台命令行评测器。再配上 <b>CliJudge++</b> 原生桌面 GUI / Android APK 与 <b>NoldOJ CLI</b> 命令行客户端：同一套沙箱安全内核，多种使用形态。</p>
     <div class="hero-cta">
       <a class="btn btn-primary" href="https://nold.dxxj.de5.net" target="_blank" rel="noopener">
         <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
@@ -316,10 +326,10 @@
       </a>
     </div>
     <div class="hero-stats">
-      <div class="stat"><b class="c1">2</b><span>开源项目</span></div>
+      <div class="stat"><b class="c1">4</b><span>开源项目</span></div>
       <div class="stat"><b class="c2">5</b><span>内置评测语言</span></div>
-      <div class="stat"><b class="c3">3</b><span>运行平台 · 仅 CliJudge</span></div>
-      <div class="stat"><b class="c4">MIT</b><span>开源许可</span></div>
+      <div class="stat"><b class="c3">4</b><span>运行平台</span></div>
+      <div class="stat"><b class="c4">MIT</b><span>两套内核许可</span></div>
     </div>
   </div>
 </header>
@@ -329,10 +339,10 @@
     <div class="sec-head reveal">
       <span class="tag">Projects</span>
       <h2>项目一览</h2>
-      <p>同样是评测系统，一个给你完整的 Web 平台，一个给你极致的命令行效率。</p>
+      <p>两套评测内核 + 两个配套客户端：一个给你完整的 Web 平台，一个给你一条命令，另外还有原生 GUI 与终端客户端。</p>
     </div>
 
-    <div class="grid">
+    <div class="grid g2">
       <div class="proj reveal">
         <div class="proj-head">
           <div class="proj-logo">OJ</div>
@@ -345,12 +355,12 @@
           <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
           nold.dxxj.de5.net
         </a>
-        <p class="proj-desc">专为 Windows 平台设计的轻量级在线评测系统。多语言判题、Job Object 安全沙箱、比赛与 Rating、AI 代码安全审查、代码查重、在线 IDE……开箱即用，一条命令启动。</p>
+        <p class="proj-desc">专为 Windows 平台设计的在线评测系统。多语言判题、Job Object 安全沙箱、比赛与 Rating、试卷与问卷、AI 代码安全审查、代码查重、在线 IDE……开箱即用，一条命令启动。</p>
         <ul class="proj-list">
-          <li>30+ 前端页面、100+ API 端点、70+ 单元测试，Node.js 24 + SQLite 零数据库依赖</li>
-          <li>四级角色体系：用户 / 教师 / 管理员 / 超级管理员</li>
-          <li>比赛、虚拟比赛、排行榜封榜、Rating 与成就、题单训练计划</li>
-          <li>AI 代码安全审查（Ollama）、代码查重、SVG 验证码、WebSocket 实时推送</li>
+          <li>49 个前端页面、160+ API 端点、345 项单元测试，Node.js 24 + 内置 <code>node:sqlite</code> 零数据库依赖</li>
+          <li>四级角色体系：用户 / 教师 / 管理员 / 超级管理员；用户组控制题目 / 比赛 / 试卷 / 题单可见性</li>
+          <li>比赛、虚拟比赛、组队赛、排行榜封榜、Rating 与成就、题单训练计划、每日一题与错题本</li>
+          <li>试卷系统（选择 / 判断 / 填空 / 大题，可匿名问卷）、私信与通知中心、AI 审查 / 提示 / 测试数据生成</li>
         </ul>
         <div class="proj-actions">
           <a class="chip cta" href="https://nold.dxxj.de5.net" target="_blank" rel="noopener">在线站点</a>
@@ -373,7 +383,7 @@
           <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
           jl.dxxj.de5.net
         </a>
-        <p class="proj-desc">轻量级命令行在线评测系统，单文件可执行、零外部依赖。Windows / Linux 双平台（x64 与 ARM64，另支持 Android Termux），内置 C / C++ / Python / Java / JavaScript，JSON 存储方便备份与迁移。</p>
+        <p class="proj-desc">轻量级命令行在线评测系统，单文件可执行、零第三方依赖（Windows 静态链接）。Windows / Linux 双平台（x64 与 ARM64，另支持 Android Termux），内置 C / C++ / Python / Java / JavaScript，JSON 存储方便备份与迁移。</p>
         <ul class="proj-list">
           <li><code>article</code> / <code>contest</code> / <code>displaylang</code> / <code>ide</code> / <code>problem</code> / <code>submit</code> 六大模块</li>
           <li>测试点生成器：按测试点编号运行，评测前自动生成 data.in / data.out</li>
@@ -388,6 +398,55 @@
           <a class="chip" href="https://www.npmjs.com/package/clijudge" target="_blank" rel="noopener">npm 安装</a>
         </div>
       </div>
+
+      <div class="proj cpp reveal">
+        <div class="proj-head">
+          <div class="proj-logo">C++</div>
+          <div>
+            <div class="proj-title">CliJudge++</div>
+            <div class="proj-sub">原生桌面 GUI · SDL2 + Dear ImGui</div>
+          </div>
+        </div>
+        <p class="proj-desc">CliJudge 的原生图形界面版本：基于 SDL2 + Dear ImGui 的桌面应用，与命令行版共用同一个 <code>data/</code> 目录与数据格式，评测在后台异步执行，界面不阻塞。</p>
+        <ul class="proj-list">
+          <li>桌面端 Windows / Linux（x64 与 ARM64），另提供 Android APK（移动端仅管理与浏览，不在设备上编译评测）</li>
+          <li>不复制数据层：直接复用 clijudge 的 <code>ProblemStore</code> / <code>ContestStore</code> / <code>SubmitStore</code> / <code>judge</code>，修改类操作共用同一把跨进程数据锁</li>
+          <li>自绘 Markdown 渲染（标题 / 列表 / 代码块 / 表格 / 引用 / 链接），不依赖浏览器或第三方渲染库</li>
+          <li>CI 构建 Windows、Linux x64 / ARM64 与 Android APK 四个产物；推 <code>v*</code> 标签时创建 Release</li>
+        </ul>
+        <div class="proj-actions">
+          <a class="chip cta" href="https://github.com/dxxjudges/clijudgepp" target="_blank" rel="noopener">GitHub 仓库</a>
+          <a class="chip" href="https://github.com/dxxjudges/clijudgepp/actions" target="_blank" rel="noopener">CI 构建产物</a>
+          <a class="chip" href="https://github.com/dxxjudges/clijudgepp#readme" target="_blank" rel="noopener">构建说明</a>
+        </div>
+      </div>
+
+      <div class="proj ncli reveal">
+        <div class="proj-head">
+          <div class="proj-logo">NC</div>
+          <div>
+            <div class="proj-title">NoldOJ CLI</div>
+            <div class="proj-sub">跨平台命令行客户端 · C++17</div>
+          </div>
+        </div>
+        <a class="proj-site" href="https://nojc.dxxj.de5.net" target="_blank" rel="noopener">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          nojc.dxxj.de5.net
+        </a>
+        <p class="proj-desc">NoldOJ 的命令行客户端：配置站点地址与私人令牌后，即可在终端刷题、出题、打比赛，或像 <code>gh api</code> 一样直接请求站点的任意接口。</p>
+        <ul class="proj-list">
+          <li>8 个预编译产物：Windows / Linux / macOS（x64、x86、arm64），npm 包内置全部平台二进制，装完即可离线运行</li>
+          <li>令牌不落明文：<code>credentials.json</code> 用 AES-256-CTR + HMAC-SHA256 加密，主密钥存系统凭据库（Windows 凭据管理器 / macOS 钥匙串 / Linux Secret Service）</li>
+          <li>Windows 走系统 WinHTTP，其余平台走 libcurl；Android / Termux 可从源码编译</li>
+          <li>本身不含题目与数据，需先配置一个可访问的 NoldOJ 站点与私人令牌</li>
+        </ul>
+        <div class="proj-actions">
+          <a class="chip cta" href="https://nojc.dxxj.de5.net" target="_blank" rel="noopener">文档站点</a>
+          <a class="chip" href="https://github.com/dxxjudges/noldoj-cli" target="_blank" rel="noopener">GitHub 仓库</a>
+          <a class="chip" href="https://github.com/dxxjudges/noldoj-cli/releases" target="_blank" rel="noopener">Releases 下载</a>
+          <a class="chip" href="https://www.npmjs.com/package/noldoj-cli" target="_blank" rel="noopener">npm 安装</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -397,7 +456,7 @@
     <div class="sec-head reveal">
       <span class="tag">Shared Core</span>
       <h2>共享的评测内核</h2>
-      <p>两个项目的判题语义保持一致：同一份题面与测试数据，可以在两套系统上得到相同的评测结果。</p>
+      <p>NoldOJ 与 CliJudge 的判题语义保持一致：同一份题面与测试数据，可以在两套系统上得到相同的评测结果。CliJudge++ 更进一步 —— 它直接复用 clijudge 的判题头文件，与命令行版是同一份实现，而不是两份需要对齐的代码。</p>
     </div>
     <div class="grid g3">
       <div class="card reveal">
@@ -469,7 +528,7 @@
     <div class="sec-head reveal">
       <span class="tag">Security</span>
       <h2>纵深防御的安全沙箱</h2>
-      <p>两个项目共享同一套沙箱设计思路：基于操作系统原生的进程隔离能力，把不可信代码关进受控环境。</p>
+      <p>NoldOJ 与 CliJudge 共享同一套沙箱设计思路：基于操作系统原生的进程隔离能力，把不可信代码关进受控环境。</p>
     </div>
     <div class="spotlight reveal">
       <div class="grid g3">
@@ -547,13 +606,18 @@
           </tr>
           <tr>
             <td class="row-name">界面</td>
-            <td>浏览器：30+ 页面，4 级角色，实时 WebSocket 推送</td>
-            <td>纯命令行：6 大模块，<code>clijudge help</code> 即上手</td>
+            <td>浏览器：49 个页面，4 级角色，实时 WebSocket 推送</td>
+            <td>纯命令行：6 大模块，<code>clijudge help</code> 即上手；另有 CliJudge++ 桌面 GUI / Android APK</td>
+          </tr>
+          <tr>
+            <td class="row-name">配套客户端</td>
+            <td>Web 前端 + <code>noldoj-cli</code> 命令行客户端（Windows / Linux / macOS）</td>
+            <td><code>clijudge</code> 命令行 + CliJudge++ 桌面 GUI / Android APK</td>
           </tr>
           <tr>
             <td class="row-name">实现</td>
             <td>Node.js 24 + Express + Socket.IO + SQLite</td>
-            <td>C++17 单文件可执行，静态链接，零外部依赖</td>
+            <td>C++17 单文件可执行，Windows 静态链接、零第三方依赖（Linux 动态链接 glibc / libstdc++）</td>
           </tr>
           <tr>
             <td class="row-name">数据存储</td>
@@ -577,8 +641,8 @@
           </tr>
           <tr>
             <td class="row-name">特色能力</td>
-            <td>比赛与 Rating、在线 IDE、AI 代码安全审查、代码查重、题单、公告与图床</td>
-            <td>测试点生成器、LemonLime CDF 互操作、HTML 比赛报告、显示语言包</td>
+            <td>比赛 / 虚拟赛 / 组队赛与 Rating、试卷与匿名问卷、用户组可见性、在线 IDE、AI 审查 / 提示 / 测试数据生成、代码查重、私信与通知</td>
+            <td>测试点生成器、交互题（interactor / grader）、LemonLime CDF 互操作、HTML 比赛报告、显示语言包</td>
           </tr>
           <tr>
             <td class="row-name">许可证</td>
@@ -589,8 +653,10 @@
       </table>
     </div>
     <div class="reveal" style="margin-top: 26px; display: grid; gap: 10px; font-size: 13.5px; color: var(--text-faint);">
-      <div><b style="color: var(--text-dim);">NoldOJ 平台：</b>仅支持 Windows（x64 为主，依赖 Node.js 24+；沙箱运行器 <code>sandbox_runner.exe</code> 需用 MinGW-w64 的 g++ 自行编译，最低 Win8+），暂不支持 Linux / macOS 直接运行。</div>
+      <div><b style="color: var(--text-dim);">NoldOJ 平台：</b>仅支持 Windows（x64 为主，依赖 Node.js 24+；沙箱运行器 <code>sandbox_runner.exe</code> 需用 MinGW-w64 的 g++ 自行编译，最低 Win8+），暂不支持 Linux / macOS 直接运行。也可直接用 <a class="lnk" href="https://github.com/dxxjudges/NoldOJ/releases" target="_blank" rel="noopener">Releases</a> 里的依赖环境安装包（内含最新版 NoldOJ 与 MinGW / Node.js）。</div>
       <div><b style="color: var(--text-dim);">CliJudge 平台：</b>单文件二进制，x64 / ARM64 均有构建；Windows Vista+、Linux（glibc）、Android 7+（Termux，仅 arm64）。npm 安装会自动按平台与架构挑选预编译产物，ARM64 版在 Release 中可单独下载。</div>
+      <div><b style="color: var(--text-dim);">CliJudge++：</b>构建时从 clijudge 仓库取头文件（CI 里固定到具体 commit），所以判题逻辑与命令行版同源。桌面端 Windows 单文件静态链接，Linux 需随包带上 <code>libSDL2-2.0.so.0</code>；Android APK 只能管理与浏览，不能在设备上编译评测。</div>
+      <div><b style="color: var(--text-dim);">NoldOJ CLI：</b>本身不含题目与数据，使用前必须先配置一个可访问的 NoldOJ 站点与私人令牌；8 个平台的二进制随 npm 包一起发布，也可在 Releases 单独下载。</div>
     </div>
   </div>
 </section>
@@ -618,6 +684,7 @@ start.bat
           <li><b style="color:var(--text);">NoldOJ</b>：安装 <a class="lnk" href="https://nodejs.org/" target="_blank" rel="noopener">Node.js 24+</a> 与 <a class="lnk" href="https://www.mingw-w64.org/" target="_blank" rel="noopener">MinGW-w64</a>，或直接下载一键安装包</li>
           <li>管理员账号 <code>admin</code>，初始密码随机生成，首次启动日志中显示一次，登录后请立即修改</li>
           <li>未编译 <code>sandbox_runner.exe</code> 时系统默认拒绝判题，可用 MinGW 执行 <code>backend\sandbox\build.bat</code> 编译</li>
+          <li>命令行客户端：<code>npm install -g noldoj-cli</code>，配置站点与私人令牌后即可在终端刷题</li>
         </ol>
       </div>
 
@@ -640,6 +707,7 @@ clijudge problem create "A + B Problem"</code></pre>
           <li><b style="color:var(--text);">CliJudge</b>：npm 会自动按平台与架构挑选预编译二进制</li>
           <li>也可从 <a class="lnk" href="https://github.com/dxxjudges/clijudge/releases" target="_blank" rel="noopener">Releases</a> 直接下载 <code>clijudge.exe</code> / <code>clijudge-linux.bin</code></li>
           <li>数据默认存放在可执行文件同级的 <code>data/</code>，可用 <code>CLIJUDGE_DATA_DIR</code> 覆盖</li>
+          <li>想要图形界面：克隆 <code>clijudgepp</code> 后 <code>cmake --build</code>，或从它的 CI 产物下载桌面版 / Android APK</li>
         </ol>
       </div>
     </div>
@@ -653,7 +721,7 @@ clijudge problem create "A + B Problem"</code></pre>
       <h2>资源与文档</h2>
       <p>所有项目文档均托管在各仓库的 Wiki 与站点上。</p>
     </div>
-    <div class="grid g3">
+    <div class="grid g2">
       <div class="card reveal">
         <div class="ico i-indigo"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg></div>
         <h3>NoldOJ Wiki</h3>
@@ -679,16 +747,30 @@ clijudge problem create "A + B Problem"</code></pre>
         </div>
       </div>
       <div class="card reveal">
+        <div class="ico i-amber"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg></div>
+        <h3>NoldOJ CLI 文档</h3>
+        <ul>
+          <li>站点配置、私人令牌与命令参考</li>
+          <li>题目 / 比赛 / 提交的终端工作流</li>
+          <li><code>noldoj api</code> 直接调用站点任意接口</li>
+        </ul>
+        <div class="proj-actions">
+          <a class="chip" href="https://nojc.dxxj.de5.net" target="_blank" rel="noopener">打开文档</a>
+        </div>
+      </div>
+      <div class="card reveal">
         <div class="ico i-green"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6m0-6L9 15"/></svg></div>
         <h3>源码与贡献</h3>
         <ul>
-          <li>两个项目均为 MIT License，欢迎 Issue 与 PR</li>
+          <li>NoldOJ 与 CliJudge 均为 MIT License，欢迎 Issue 与 PR</li>
           <li>NoldOJ 提供贡献指南与安全策略文档</li>
-          <li>CliJudge 支持 CMake 与单命令 g++ 构建</li>
+          <li>CliJudge 支持 CMake 与单命令 g++ 构建，CliJudge++ 复用其头文件</li>
         </ul>
         <div class="proj-actions">
           <a class="chip" href="https://github.com/dxxjudges/NoldOJ" target="_blank" rel="noopener">NoldOJ</a>
           <a class="chip" href="https://github.com/dxxjudges/clijudge" target="_blank" rel="noopener">CliJudge</a>
+          <a class="chip" href="https://github.com/dxxjudges/clijudgepp" target="_blank" rel="noopener">CliJudge++</a>
+          <a class="chip" href="https://github.com/dxxjudges/noldoj-cli" target="_blank" rel="noopener">NoldOJ CLI</a>
         </div>
       </div>
     </div>
@@ -704,15 +786,15 @@ clijudge problem create "A + B Problem"</code></pre>
     <div class="reveal">
       <details open>
         <summary>我该选 NoldOJ 还是 CliJudge？</summary>
-        <p>需要给学校、团队或公开站点提供完整的做题 / 比赛 / 排行体验，选 <b>NoldOJ</b>；只需要在本地或服务器上批量评测题库、跑脚本化流水线，选 <b>CliJudge</b>。两者题面与评测语义互通，数据可通过 LemonLime CDF 迁移。</p>
+        <p>需要给学校、团队或公开站点提供完整的做题 / 比赛 / 排行体验，选 <b>NoldOJ</b>（终端党可以再装 <code>noldoj-cli</code>）；只需要在本地或服务器上批量评测题库、跑脚本化流水线，选 <b>CliJudge</b>，想要图形界面就用同源的 <b>CliJudge++</b>。NoldOJ 与 CliJudge 的题面与评测语义互通，数据可通过 LemonLime CDF 迁移。</p>
       </details>
       <details>
-        <summary>两个项目会同时维护吗？</summary>
-        <p>会。NoldOJ 与 CliJudge 是同一组织下的两个独立仓库，各自有独立的版本节奏、Wiki 与发布页。</p>
+        <summary>这些项目会同时维护吗？</summary>
+        <p>会。四个仓库各自有独立的版本节奏、Wiki 与发布页：NoldOJ 是 Web 全栈，CliJudge 是评测内核与命令行，CliJudge++ 复用 clijudge 的头文件（CI 中固定到具体 commit），NoldOJ CLI 只依赖 NoldOJ 的 HTTP API，互不阻塞。</p>
       </details>
       <details>
         <summary>可以商用或二次开发吗？</summary>
-        <p>可以。两个项目均采用 MIT License，允许商业使用、修改与再分发，保留版权声明即可。</p>
+        <p>可以。<b>NoldOJ</b> 与 <b>CliJudge</b> 均采用 MIT License，允许商业使用、修改与再分发，保留版权声明即可；CliJudge++ 与 NoldOJ CLI 的许可信息以各自仓库为准。</p>
       </details>
       <details>
         <summary>沙箱是否绝对安全？</summary>
@@ -729,10 +811,11 @@ clijudge problem create "A + B Problem"</code></pre>
 <footer>
   <div class="wrap">
     <a class="brand" href="#top"><img class="logo" src="assets/logo/logo.svg" alt="dxxjudges"> dxxjudges</a>
-    <p style="margin-top: 12px;">开源在线评测系统组织 · NoldOJ &amp; CliJudge · MIT License</p>
+    <p style="margin-top: 12px;">开源在线评测系统组织 · NoldOJ · CliJudge · CliJudge++ · NoldOJ CLI</p>
     <p style="margin-top: 8px; display: flex; gap: 24px; justify-content: center; flex-wrap: wrap;">
       <a href="https://nold.dxxj.de5.net" target="_blank" rel="noopener" style="color: var(--accent-2);">NoldOJ 站点</a>
       <a href="https://jl.dxxj.de5.net" target="_blank" rel="noopener" style="color: var(--accent-2);">CliJudge 站点</a>
+      <a href="https://nojc.dxxj.de5.net" target="_blank" rel="noopener" style="color: var(--accent-2);">NoldOJ CLI 文档</a>
       <a href="https://github.com/dxxjudges" target="_blank" rel="noopener" style="color: var(--accent-2);">GitHub 组织</a>
       <a href="mailto:dxx114514@hotmail.com" style="color: var(--accent-2);">联系: dxx114514@hotmail.com</a>
     </p>
